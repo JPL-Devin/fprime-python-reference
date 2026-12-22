@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="668" height="321" viewBox="-8 -8 668 321">
+<style>
+    text { font-family: Helvetica, Arial, sans-serif; font-size: 11px; font-weight: normal; }
+    .sprotty-node { fill: #dbe9f9; stroke: #1b1b1b; stroke-width: 1.5; }
+    .sprotty-label { fill: #1b1b1b; stroke: none; }
+    .node-label { fill: #1b1b1b; }
+    .sprotty-port { fill: #1b1b1b; stroke: #7b337d; stroke-width: 1; }
+    .sprotty-edge { fill: none; stroke: #3b3b3b; }
+    .sprotty-edge-arrow { fill: #3b3b3b; stroke-width: 0; }
+    .component-active { stroke: #3FB984; }
+    .component-passive { stroke: #fe92a8; }
+    .topology-node { fill: #f1f1f1; stroke: #1b1b1b; stroke-dasharray: 8 4; }
+    .boundary-port { stroke: #1b1b1b; stroke-width: 1; }
+    .boundary-input { fill: #9cc8ff; }
+    .boundary-output { fill: #f5c58a; }
+    .sprotty-edge path.edge-implicit { stroke-dasharray: 5 4; opacity: 0.85; }
+    .sprotty-edge path.edge-bus { stroke-width: 3px; }
+    .sprotty-edge path.edge-bus.edge-implicit { stroke-dasharray: 8 5; }
+    .sprotty-edge .edge-bus-slash { stroke-width: 1.5px; }
+    .port-sync { fill: #fe92a8; }
+    .port-guarded { fill: #FDD35C; }
+    </style>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse" class="sprotty-edge-arrow"><path d="M 0 0 L 10 5 L 0 10 z"/></marker>
+</defs>
+<rect x="-8" y="-8" width="668" height="321" fill="#ffffff"/>
+<g id="FileHandling.fileDownlink" transform="translate(269,188)"><rect class="sprotty-node task component-active" width="94" height="100" rx="10"/><text class="sprotty-label node-label" x="17.50" y="46">fileDownlink</text><text class="sprotty-label node-label" x="5" y="60">Svc.FileDownlink</text><g id="FileHandling.fileDownlink.FileComplete.0" transform="translate(94,63.33)"><title>FileHandling.fileDownlink.FileComplete.0 (output)</title><rect class="sprotty-port" width="10" height="10"/><text class="sprotty-label" x="15" y="21">FileComplete</text></g><g id="FileHandling.fileDownlink.Run.0" transform="translate(-10,80)"><title>FileHandling.fileDownlink.Run.0 (async)</title><rect class="sprotty-port port-async" width="10" height="10"/><text class="sprotty-label" x="-26" y="21">Run</text></g><g id="FileHandling.fileDownlink.SendFile.0" transform="translate(-10,45)"><title>FileHandling.fileDownlink.SendFile.0 (guarded)</title><rect class="sprotty-port port-guarded" width="10" height="10"/><text class="sprotty-label" x="-49" y="21">SendFile</text></g><g id="FileHandling.fileDownlink.bufferReturn.0" transform="translate(-10,10)"><title>FileHandling.fileDownlink.bufferReturn.0 (async)</title><rect class="sprotty-port port-async" width="10" height="10"/><text class="sprotty-label" x="-67" y="21">bufferReturn</text></g><g id="FileHandling.fileDownlink.bufferSendOut.0" transform="translate(94,26.67)"><title>FileHandling.fileDownlink.bufferSendOut.0 (output)</title><rect class="sprotty-port" width="10" height="10"/><text class="sprotty-label" x="15" y="-5">bufferSendOut</text></g></g>
+<g id="FileHandling.fileManager" transform="translate(270,12)"><rect class="sprotty-node task component-active" width="93" height="38" rx="10"/><text class="sprotty-label node-label" x="17.50" y="15">fileManager</text><text class="sprotty-label node-label" x="5" y="29">Svc.FileManager</text><g id="FileHandling.fileManager.schedIn.0" transform="translate(-10,14)"><title>FileHandling.fileManager.schedIn.0 (sync)</title><rect class="sprotty-port port-sync" width="10" height="10"/><text class="sprotty-label" x="-44" y="21">schedIn</text></g></g>
+<g id="FileHandling.fileUplink" transform="translate(281,71)"><rect class="sprotty-node task component-active" width="80" height="38" rx="10"/><text class="sprotty-label node-label" x="17.50" y="15">fileUplink</text><text class="sprotty-label node-label" x="5" y="29">Svc.FileUplink</text><g id="FileHandling.fileUplink.bufferSendIn.0" transform="translate(-10,14)"><title>FileHandling.fileUplink.bufferSendIn.0 (async)</title><rect class="sprotty-port port-async" width="10" height="10"/><text class="sprotty-label" x="-68" y="21">bufferSendIn</text></g><g id="FileHandling.fileUplink.bufferSendOut.0" transform="translate(80,14)"><title>FileHandling.fileUplink.bufferSendOut.0 (output)</title><rect class="sprotty-port" width="10" height="10"/><text class="sprotty-label" x="15" y="21">bufferSendOut</text></g></g>
+<g id="FileHandling.prmDb" transform="translate(288,130)"><rect class="sprotty-node task component-active" width="66" height="38" rx="10"/><text class="sprotty-label node-label" x="16.50" y="15">prmDb</text><text class="sprotty-label node-label" x="5" y="29">Svc.PrmDb</text></g>
+<g id="FileHandling.Subtopology.fileDownlinkBufferReturn.0" transform="translate(12,173)"><polygon class="sprotty-node boundary-port boundary-input" points="0,0 150,0 160,12 150,24 0,24 10,12"/><text class="sprotty-label node-label" text-anchor="middle" x="80" y="15">fileDownlinkBufferReturn</text></g>
+<g id="FileHandling.Subtopology.fileDownlinkBufferSendOut.0" transform="translate(470,200.33)"><polygon class="sprotty-node boundary-port boundary-output" points="0,0 160,0 170,12 160,24 0,24 10,12"/><text class="sprotty-label node-label" text-anchor="middle" x="85" y="15">fileDownlinkBufferSendOut</text></g>
+<g id="FileHandling.Subtopology.fileDownlinkFileComplete.0" transform="translate(470,244.33)"><polygon class="sprotty-node boundary-port boundary-output" points="0,0 152,0 162,12 152,24 0,24 10,12"/><text class="sprotty-label node-label" text-anchor="middle" x="81" y="15">fileDownlinkFileComplete</text></g>
+<g id="FileHandling.Subtopology.fileDownlinkRun.0" transform="translate(55,261)"><polygon class="sprotty-node boundary-port boundary-input" points="0,0 107,0 117,12 107,24 0,24 10,12"/><text class="sprotty-label node-label" text-anchor="middle" x="58.50" y="15">fileDownlinkRun</text></g>
+<g id="FileHandling.Subtopology.fileDownlinkSendFile.0" transform="translate(31,217)"><polygon class="sprotty-node boundary-port boundary-input" points="0,0 131,0 141,12 131,24 0,24 10,12"/><text class="sprotty-label node-label" text-anchor="middle" x="70.50" y="15">fileDownlinkSendFile</text></g>
+<g id="FileHandling.Subtopology.fileManagerSchedIn.0" transform="translate(36,19)"><polygon class="sprotty-node boundary-port boundary-input" points="0,0 126,0 136,12 126,24 0,24 10,12"/><text class="sprotty-label node-label" text-anchor="middle" x="68" y="15">fileManagerSchedIn</text></g>
+<g id="FileHandling.Subtopology.fileUplinkBufferSendIn.0" transform="translate(25,78)"><polygon class="sprotty-node boundary-port boundary-input" points="0,0 137,0 147,12 137,24 0,24 10,12"/><text class="sprotty-label node-label" text-anchor="middle" x="73.50" y="15">fileUplinkBufferSendIn</text></g>
+<g id="FileHandling.Subtopology.fileUplinkBufferSendOut.0" transform="translate(470,78)"><polygon class="sprotty-node boundary-port boundary-output" points="0,0 146,0 156,12 146,24 0,24 10,12"/><text class="sprotty-label node-label" text-anchor="middle" x="78" y="15">fileUplinkBufferSendOut</text></g>
+<g id="boundary.fileDownlinkBufferReturn.0" class="sprotty-edge"><path d="M 172,185 L 182,185 L 182,203 L 259,203" marker-end="url(#arrow)"/></g>
+<g id="boundary.fileDownlinkBufferSendOut.0" class="sprotty-edge"><path d="M 373,219.67 L 460,219.67 L 460,212.33 L 470,212.33" marker-end="url(#arrow)"/></g>
+<g id="boundary.fileDownlinkFileComplete.0" class="sprotty-edge"><path d="M 373,256.33 L 470,256.33" marker-end="url(#arrow)"/></g>
+<g id="boundary.fileDownlinkRun.0" class="sprotty-edge"><path d="M 172,273 L 259,273" marker-end="url(#arrow)"/></g>
+<g id="boundary.fileDownlinkSendFile.0" class="sprotty-edge"><path d="M 172,229 L 182,229 L 182,238 L 259,238" marker-end="url(#arrow)"/></g>
+<g id="boundary.fileManagerSchedIn.0" class="sprotty-edge"><path d="M 172,31 L 260,31" marker-end="url(#arrow)"/></g>
+<g id="boundary.fileUplinkBufferSendIn.0" class="sprotty-edge"><path d="M 172,90 L 271,90" marker-end="url(#arrow)"/></g>
+<g id="boundary.fileUplinkBufferSendOut.0" class="sprotty-edge"><path d="M 371,90 L 470,90" marker-end="url(#arrow)"/></g>
+</svg>
